@@ -1,0 +1,14 @@
+{
+    "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+    "actorSpecification": 1,
+    "name": "semantic-web-snapshot",
+    "title": "Semantic Web Snapshot — Compact @eN DOM & Accessibility Tree",
+    "description": "Extract compact @eN semantic DOM & accessibility snapshots from JS-rendered web pages for AI agents, cutting LLM page context by 70-95% while masking sensitive fields.",
+    "version": "0.1",
+    "inputSchema": "./input_schema.json",
+    "outputSchema": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile"
+}

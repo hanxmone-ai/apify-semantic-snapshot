@@ -1,0 +1,20 @@
+{
+    "name": "semantic-web-snapshot",
+    "version": "0.1.0",
+    "type": "module",
+    "description": "Extract compact @eN semantic DOM & accessibility snapshots from JS-rendered web pages for AI agents.",
+    "engines": {
+        "node": ">=22"
+    },
+    "dependencies": {
+        "apify": "^4.0.0",
+        "@crawlee/playwright": "^4.0.0",
+        "playwright": "1.65.1"
+    },
+    "scripts": {
+        "start": "node src/main.js",
+        "postinstall": "npx crawlee install-playwright-browsers"
+    },
+    "author": "Han Chew",
+    "license": "MIT"
+}

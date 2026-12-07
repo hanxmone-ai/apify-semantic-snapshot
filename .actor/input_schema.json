@@ -1,0 +1,88 @@
+{
+    "$schema": "https://apify.com/schemas/v1/input.ide.json",
+    "title": "Semantic Web Snapshot",
+    "description": "Crawl JS-rendered pages with Playwright and extract compact @eN semantic DOM snapshots + token compression metrics for AI agents.",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Start URLs",
+            "type": "array",
+            "description": "Web pages to snapshot.",
+            "editor": "requestListSources",
+            "prefill": [
+                {
+                    "url": "https://example.com"
+                }
+            ]
+        },
+        "maxRequestsPerCrawl": {
+            "title": "Max pages per run",
+            "type": "integer",
+            "description": "Maximum number of URLs to process in a single run.",
+            "default": 20,
+            "minimum": 1,
+            "maximum": 1000
+        },
+        "maxChars": {
+            "title": "Snapshot character budget",
+            "type": "integer",
+            "description": "Maximum characters in each compact semantic snapshot.",
+            "default": 6000,
+            "minimum": 500,
+            "maximum": 50000
+        },
+        "maxElements": {
+            "title": "Max interactive elements",
+            "type": "integer",
+            "description": "Maximum interactive @eN elements included per page.",
+            "default": 150,
+            "minimum": 10,
+            "maximum": 1000
+        },
+        "includeText": {
+            "title": "Include headings & body text",
+            "type": "boolean",
+            "description": "Include deduplicated headings and readable body blocks below interactive @eN elements.",
+            "default": true
+        },
+        "sensitive": {
+            "title": "Mask sensitive input fields",
+            "type": "boolean",
+            "description": "Automatically mask password, OTP, token, CVV, and API key values as •••.",
+            "default": true
+        },
+        "sameHrefLimit": {
+            "title": "Same-path link fold limit",
+            "type": "integer",
+            "description": "Collapse repeated links sharing the same URL path after N items.",
+            "default": 3,
+            "minimum": 1,
+            "maximum": 50
+        },
+        "waitForMs": {
+            "title": "Post-load settle delay (ms)",
+            "type": "integer",
+            "description": "Optional settle delay in milliseconds after navigation for client-side hydration.",
+            "default": 500,
+            "minimum": 0,
+            "maximum": 15000
+        },
+        "includeRefsMap": {
+            "title": "Include structured @eN refs JSON",
+            "type": "boolean",
+            "description": "Include the structured @eN -> {role, name, href} mapping alongside the compact text snapshot.",
+            "default": true
+        },
+        "proxyConfiguration": {
+            "title": "Proxy configuration",
+            "type": "object",
+            "description": "Optional Apify Proxy settings.",
+            "editor": "proxy",
+            "default": {
+                "useApifyProxy": false
+            }
+        }
+    },
+    "required": ["startUrls"]
+}
