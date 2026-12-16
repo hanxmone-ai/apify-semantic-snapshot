@@ -43,3 +43,16 @@ Instead of feeding 80,000+ tokens of raw HTML or heavyweight screenshots into an
 - `sameHrefLimit` *(default: 3)*: Fold repeated links sharing the same path after N occurrences.
 - `waitForMs` *(default: 500)*: Settle delay after load for client-side rendering.
 - `includeRefsMap` *(default: true)*: Include the structured `refs` lookup object.
+
+## Example Tasks — Ready-to-Run Use Cases
+
+Each example task opens with the input already set and a sample dataset attached, so you can clone it in one click, run it, and swap in your own URLs.
+
+| Example task | What it does | Demo page → context cut |
+|---|---|---|
+| [Extract LLM-Ready Markdown & Semantic Tree from Dynamic Docs](https://apify.com/hanxmone/semantic-web-snapshot/examples/llm-ready-markdown-from-docs) | Turn a JS-rendered docs page into LLM-ready text plus a semantic element tree | Playwright docs → 95.1% |
+| [Monitor SaaS Pricing Pages & Structured Feature Tables](https://apify.com/hanxmone/semantic-web-snapshot/examples/saas-pricing-page-monitor) | Track pricing pages and feature tables on a schedule | Resend pricing → 99.5% |
+| [Ingest Docs & Product Pages into RAG-Ready Snapshots](https://apify.com/hanxmone/semantic-web-snapshot/examples/rag-ready-web-pages) | Batch-ingest pages for RAG pipelines, one dataset item per page | FastAPI tutorial ×3 → 94.9–96.3% |
+| [Audit Accessibility Trees & Element Roles from Live Pages](https://apify.com/hanxmone/semantic-web-snapshot/examples/accessibility-tree-audit) | Snapshot ARIA roles and the accessibility tree for WCAG review | W3C WAI demo page → 82.8% |
+| [Monitor SaaS Status Pages & Feed Incidents to AI Workflows](https://apify.com/hanxmone/semantic-web-snapshot/examples/status-page-incident-monitor) | Feed structured incident data to n8n, Make, or Zapier on a schedule | status.openai.com → 99.8% |
+| [Track Competitor Changelogs & Release Notes with AI](https://apify.com/hanxmone/semantic-web-snapshot/examples/competitor-changelog-monitor) | Follow competitor release notes without reading raw HTML | Stripe changelog → 90% |
